@@ -1,4 +1,4 @@
-# 👩‍💻 Salma Mohamed Sayed
+# 👩‍💻 Salma Sayed
 
 📧 [Salmasayed269@gmail.com](mailto:Salmasayed269@gmail.com)  
 📞 +20 155 503 1062 | +20 105 087 8980  
